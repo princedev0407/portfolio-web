@@ -25,15 +25,15 @@ This portfolio showcases my skills, projects, and experience as a software devel
 
 ---
 
-# Clone the repository
+## Clone the repository
 
-# Navigate to project directory
+## Navigate to project directory
 
-# Install dependencies
-npm install
+## Install dependencies
+ - npm install
 
-# Start development server
-npm run dev
+## Start development server
+ - npm run dev
 
 
 
