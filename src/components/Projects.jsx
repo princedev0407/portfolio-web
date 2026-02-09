@@ -7,7 +7,7 @@ const majorProjects = [
     description:
       "Full-stack system built using Hibernate, JSP, Servlets and PostgreSQL following MVC architecture.",
     tech: ["Hibernate", "JSP", "Servlet", "PostgreSQL", "MVC"],
-    github: "https://github.com/princedev0407",
+    github: "https://github.com/princedev0407/Student-Management-System",
   },
   {
     title: "E-Commerce Web App",
@@ -21,7 +21,7 @@ const majorProjects = [
     description:
       "Personal portfolio website built using React, Vite and Tailwind CSS.",
     tech: ["React", "Vite", "Tailwind"],
-    github: "https://github.com/princedev0407",
+    github: "https://github.com/princedev0407/portfolio-web",
   },
 ];
 
