@@ -14,7 +14,7 @@ const majorProjects = [
     description:
       "E-commerce platform with authentication, cart, order management and backend integration.",
     tech: ["React", "Spring Boot", "PostgreSQL"],
-    github: "https://github.com/princedev0407",
+    github: "https://github.com/princedev0407/E-Commerce_Shoply",
   },
   {
     title: "Portfolio Website",
